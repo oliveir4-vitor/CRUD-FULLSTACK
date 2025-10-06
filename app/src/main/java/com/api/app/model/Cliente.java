@@ -1,6 +1,7 @@
 package com.api.app.model;
 
 import java.util.Date;
+import java.util.Optional;
 
 import org.springframework.format.annotation.DateTimeFormat;
 
@@ -36,4 +37,9 @@ public class Cliente {
 
     @DateTimeFormat
     private Date timestamp;
+
+    public Optional<Cliente> map(Object object) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'map'");
+    }
 }

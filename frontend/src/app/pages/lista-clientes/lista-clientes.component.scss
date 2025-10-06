@@ -1,0 +1,30 @@
+
+
+mat-toolbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px 0 50px;
+}
+
+
+.client-list-container {
+  width: 1200px;
+}
+
+.title-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-chip {
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  &.ativo {
+    background-color: #3aca52; // purple
+  }
+  &.inativo {
+    background-color: #e42e2e; // green
+  }
+}
